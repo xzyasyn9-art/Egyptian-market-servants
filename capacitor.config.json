@@ -1,0 +1,6 @@
+{
+  "appId": "com.alkhtam.app",
+  "appName": "الختام",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

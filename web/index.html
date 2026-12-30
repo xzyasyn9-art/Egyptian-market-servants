@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091426">
+  <title>الختام | AL-KHTAM</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="mark">خ</div>
+    <div><b>الختام</b><small>AL-KHTAM · منصة توثيق المستندات</small></div>
+    <span class="secure">● مساحة آمنة</span>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">DIGITAL DOCUMENT TRUST</p>
+      <h1>ختمك الرقمي،<br><em>بهوية موثوقة.</em></h1>
+      <p>أنشئ مسودات الأختام، أرفق المستندات، واستعن بالمساعد الذكي.</p>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><h2>المساعد الذكي</h2><span class="tag">GROQ API</span></div>
+      <p class="muted">اكتب وصف الختم أو اسأل عن طريقة استخدام المنصة.</p>
+      <textarea id="prompt" rows="3" placeholder="مثال: اقترح وصفًا لختم شركة خاص بي..."></textarea>
+      <button id="ask">إرسال للمساعد</button>
+      <pre id="answer" class="answer">ستظهر الإجابة هنا.</pre>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><h2>بصمة المستند</h2><span class="tag">SHA-256</span></div>
+      <p class="muted">احسب بصمة الملف محليًا للمقارنة لاحقًا. هذه البصمة وحدها ليست توقيعًا رقميًا موثوقًا.</p>
+      <input id="file" type="file" accept=".pdf,image/*">
+      <button id="hash">حساب البصمة</button>
+      <code id="digest" class="digest">لم يتم اختيار ملف.</code>
+    </section>
+
+    <section class="notice">
+      <b>مهم قبل الاستخدام الرسمي</b>
+      <p>هذه نسخة تأسيسية. لا تعتبر صورة الختم أو بصمة SHA-256 وحدهما إثباتًا قانونيًا. التوقيع الموثوق يتطلب حسابات موثقة ومفتاح توقيع محفوظًا على الخادم وآلية تحقق مستقلة.</p>
+    </section>
+  </main>
+  <footer>AL-KHTAM · نسخة تأسيسية 0.1</footer>
+  <script src="app.js"></script>
+</body>
+</html>
